@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+fastapi
+uvicorn
+gunicorn
+numpy
+faiss-cpu
+pypdf
+sentence-transformers
+python-dotenv
+python-multipart
+pydantic
+google-genai
+requests
+groq
+torch --index-url https://download.pytorch.org/whl/cpu
+slowapi
